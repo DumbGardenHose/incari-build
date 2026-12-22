@@ -164,7 +164,7 @@ tasks.register<JavaExec>("teavm") {
     classpath = webbuildTool
     mainClass = "incari.tools.webbuild.Main"
     javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(25) }
-    maxHeapSize = "20g"
+    maxHeapSize = "12g"
     val libraries = repoRoot.dir("work/cache/libraries").asFile
     // Incari's classes and the game as :client compiled it; the tool adds the Mojang libraries
     // tools/survey/rules.txt keeps. Mojang's other jars (LWJGL, JNA...) stay out on purpose.
